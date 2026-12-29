@@ -4,7 +4,7 @@ Compare Saudi poultry imports by origin. Separate changes in supplier mix from c
 
 **Poultry and eggs** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/equity-research-data)
 
-> **Run timed out** · The offline suite passed. The live check reached its time limit before a complete result was verified. Allow additional time for the initial download.
+> **Rate limited** · The offline suite passed. The provider rate-limited the download. Allow the quota to reset before retrying.
 
 ## Data and method
 
