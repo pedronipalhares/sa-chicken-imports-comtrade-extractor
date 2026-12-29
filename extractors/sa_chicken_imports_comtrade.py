@@ -62,7 +62,7 @@ class SaudiChickenImportsExtractor:
     REPORTER_CODE = 682  # Saudi Arabia (M49)
     # Saudi monthly Comtrade data starts in January 2015; 2014 and earlier are
     # empty across every chicken code (probed through 2013).
-    START_PERIOD = '201501'
+    START_PERIOD = os.getenv("COMTRADE_START", "201501").replace("-", "")
     REQUEST_SLEEP = 2.0  # seconds between calls; preview throttles to ~1 req/s
     MAX_RETRIES = 8
     MAX_BACKOFF = 60

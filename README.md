@@ -30,6 +30,8 @@ python -m pip install -r requirements.txt
 
 The code does not require an API key. Access remains subject to the source provider’s terms and availability.
 
+For a shorter first download set `COMTRADE_START=2026-09` in the environment. The default start is 2015-01. Use a fresh output folder when comparing different backfill windows. Monthly requests are subject to Comtrade quotas.
+
 ## Run and verify
 
 ```sh
