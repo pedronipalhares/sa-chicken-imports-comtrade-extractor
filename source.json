@@ -1,0 +1,23 @@
+{
+  "name": "Saudi Arabia · Chicken imports Comtrade",
+  "hosts": [
+    "comtradeapi.un.org"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "sa_chicken_imports_comtrade",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "SA_IMPORTS_CHICKEN.csv",
+          "SA_IMPORTS_CHICKEN_SUMMARY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
